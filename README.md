@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Elías Zúñiga</h1>
+<h1 align="center">Hi 👋, I'm Elías Zúnigga</h1>
 <h3 align="center">A passionate developer from México</h3>
 
 - 🔭 I’m currently working on **my college degree**
